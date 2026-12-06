@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Test & QA runtime artifacts
+playwright-report/
+test-results/
+/evidence/
+
+# Internal documentation, research, harness & dev references (local only)
+/AGENTS.md
+/HANDOFF-PROMPT.md
+/MANIFEST.json
+/RESEARCH-BRIEF.md
+/docs/
+/art/
+
+# Local AI / editor harness folders
+.agents/
+.claude/
+.cursor/
+.gemini/
+.vscode/
+
+# OS & environment files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

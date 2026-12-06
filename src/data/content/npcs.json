@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "npcs": [
+    {
+      "id": "npc-keeper",
+      "name": "The Keeper",
+      "title": "Keeper of the Last Hearth",
+      "chunkId": "hub-last-hearth",
+      "assetId": "AC-NPC-KEEPER",
+      "position": { "x": -2.5, "y": 0, "z": 3.0 },
+      "services": ["dialogue", "quest-main-ember", "level-up"],
+      "questIds": ["quest-main-ember"],
+      "dialogue": [
+        {
+          "id": "keeper-intro-1",
+          "text": "The First Flame fractured when the King reached for eternity. Only ember-bound knights endure the ash."
+        },
+        {
+          "id": "keeper-intro-2",
+          "text": "Cross the Chapel Ruins and unseal the Hollow Crypt. Break the Hollow Guard's vigil so the hearth may hold."
+        },
+        {
+          "id": "keeper-complete",
+          "text": "The curse ebbs from the stone. Though wider marches await beyond the ash, this sanctuary endures."
+        }
+      ]
+    },
+    {
+      "id": "npc-smith",
+      "name": "The Smith",
+      "title": "Ironbound Forger",
+      "chunkId": "hub-last-hearth",
+      "assetId": "AC-NPC-SMITH",
+      "position": { "x": 4.0, "y": 0, "z": -1.5 },
+      "services": ["dialogue", "weapon-upgrade"],
+      "questIds": [],
+      "dialogue": [
+        {
+          "id": "smith-intro-1",
+          "text": "Bring me Cinders from the March and I will draw fresh temper from your Ashen Longsword."
+        },
+        {
+          "id": "smith-cap",
+          "text": "That blade holds all the ember-edge this anvil can coax. Strike true in the Crypt."
+        }
+      ]
+    },
+    {
+      "id": "npc-archivist",
+      "name": "The Archivist",
+      "title": "Chronicler of Ash",
+      "chunkId": "hub-last-hearth",
+      "assetId": "AC-NPC-ARCHIVIST",
+      "position": { "x": -4.5, "y": 0, "z": -3.5 },
+      "services": ["dialogue", "quest-side-echo"],
+      "questIds": ["quest-side-echo"],
+      "dialogue": [
+        {
+          "id": "archivist-intro-1",
+          "text": "A weathered memorial still stands inside Ashen Woods. Read its inscription before the rot erases the names."
+        },
+        {
+          "id": "archivist-complete",
+          "text": "Then the March still remembers its defenders. Take this Cinder Echo; let its spark sharpen your steel."
+        }
+      ]
+    }
+  ]
+}

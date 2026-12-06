@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "simulation": {
+    "fixedHz": 60,
+    "fixedDtSec": 0.016666666666666666,
+    "maxAccumClampMs": 100,
+    "maxStepsPerFrame": 5,
+    "inputBufferMs": 150,
+    "snapshotHz": 20
+  },
+  "hero": {
+    "id": "hero-ashen-knight",
+    "heightM": 1.85,
+    "radiusM": 0.35,
+    "baseHp": 100,
+    "hpPerVit": 12,
+    "baseStamina": 100,
+    "staminaPerEnd": 8,
+    "skillDamagePerWill": 0.06,
+    "minLevel": 1,
+    "maxLevel": 8,
+    "levelCostBaseCinders": 40,
+    "levelCostStepCinders": 20,
+    "walkSpeedMps": 2.0,
+    "runSpeedMps": 4.2,
+    "sprintSpeedMps": 6.0,
+    "accelMps2": 12.0,
+    "decelMps2": 16.0,
+    "maxSlopeDeg": 45,
+    "maxStepHeightM": 0.25,
+    "startingEquipped": [
+      "sword-ashen",
+      "shield-iron",
+      "helm-ashen",
+      "chest-ashen",
+      "greaves-ashen",
+      "cloak-ashen"
+    ]
+  },
+  "combat": {
+    "staminaRegenPerSec": 28,
+    "staminaRegenDelayMs": 450,
+    "sprintStaminaPerSec": 12,
+    "comboInputWindowMs": 150,
+    "dodgeCancelRecoveryWindowMs": 100,
+    "startupAimAssistDeg": 25,
+    "dodge": {
+      "startupMs": 70,
+      "activeIframeMs": 110,
+      "recoveryMs": 350,
+      "staminaCost": 24,
+      "displacementM": 2.1
+    },
+    "parry": {
+      "startupMs": 90,
+      "activeMs": 180,
+      "recoveryMs": 360,
+      "staminaCost": 12,
+      "perfectWindowStartMs": 45,
+      "perfectWindowEndMs": 135,
+      "normalCounterWindowMs": 600,
+      "perfectCounterWindowMs": 1000,
+      "perfectResonanceGain": 20
+    },
+    "guard": {
+      "arcHalfAngleDeg": 60,
+      "damageReductionRatio": 0.8,
+      "staminaDrainFactor": 0.6,
+      "minStaminaDrain": 8,
+      "guardBreakStaggerMs": 700
+    },
+    "heal": {
+      "startupMs": 250,
+      "activeMs": 100,
+      "recoveryMs": 450,
+      "flaskHealAmount": 45,
+      "flaskMaxCharges": 3,
+      "balmHealAmount": 25
+    },
+    "resonance": {
+      "max": 100,
+      "gainOnHit": 5,
+      "gainOnKill": 10,
+      "gainOnPerfectParry": 20
+    },
+    "poise": {
+      "resetDelayMs": 2000,
+      "staggerCooldownMs": 8000,
+      "basicStaggerMs": 650,
+      "eliteStaggerMs": 450,
+      "bossStaggerMs": 900
+    },
+    "hitStop": {
+      "lightMs": 35,
+      "heavyMs": 55,
+      "perfectParryMs": 70
+    },
+    "weaponUpgrade": {
+      "maxUpgradeLevel": 2,
+      "plus1CostCinders": 60,
+      "plus1BonusDamage": 5,
+      "plus2CostCinders": 100,
+      "plus2BonusDamage": 10
+    },
+    "interaction": {
+      "cindersRecoverRadiusM": 1.5,
+      "npcInteractRadiusM": 2.4
+    }
+  },
+  "ai": {
+    "maxActiveNearbyRegular": 4,
+    "maxSimultaneousAttackTokens": 2,
+    "awarenessRadiusM": 10,
+    "sprintHearingRadiusM": 5,
+    "leashRadiusM": 20,
+    "navReplanHz": 5,
+    "bossArenaRadiusM": 11,
+    "bossCurseSafeOutsideM": 4
+  },
+  "camera": {
+    "fovDeg": 58,
+    "followDistanceM": 3.6,
+    "bossFollowDistanceM": 4.2,
+    "shoulderOffsetM": 0.32,
+    "pivotHeightM": 1.45,
+    "minPitchDeg": -35,
+    "maxPitchDeg": 50,
+    "followSmoothingMs": 100,
+    "rotationSmoothingMs": 80,
+    "occlusionInwardMs": 60,
+    "occlusionOutwardMs": 250,
+    "lockOnAcquireM": 14,
+    "lockOnBreakM": 18,
+    "lockOnLosGraceMs": 1500,
+    "shakeMaxTranslationM": 0.08,
+    "shakeMaxRotationDeg": 1.0,
+    "shakeDecayMs": 120
+  },
+  "renderBudgets": {
+    "normalMaxDrawCalls": 180,
+    "normalMaxVisibleTris": 650000,
+    "normalMaxParticles": 1500,
+    "bossMaxDrawCalls": 200,
+    "bossMaxVisibleTris": 750000,
+    "bossMaxParticles": 1800,
+    "maxShadowedDirectionalLights": 1,
+    "maxShadowedLocalLights": 2,
+    "maxLocalLightsPerMesh": 4,
+    "maxShadowCasters": 80,
+    "highShadowMapSize": 2048,
+    "lowShadowMapSize": 1024,
+    "highMaxTextureMiB": 512,
+    "lowMaxTextureMiB": 256,
+    "highRenderScale": 1.0,
+    "lowRenderScale": 0.75,
+    "maxInitialTransferMiB": 20,
+    "maxTotalTransferMiB": 60,
+    "maxPerChunkTransferMiB": 8
+  }
+}

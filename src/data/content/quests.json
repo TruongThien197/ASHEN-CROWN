@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "quests": [
+    {
+      "id": "quest-main-ember",
+      "kind": "main",
+      "title": "The Unsealed Crypt",
+      "summary": "Seek sanctuary in Last Hearth, traverse the Ashen March to the Chapel Ruins, unseal the Hollow Crypt, and defeat the Hollow Guard.",
+      "rewardCinders": 60,
+      "rewardItemId": null,
+      "startStepId": "step-main-awaken",
+      "steps": [
+        {
+          "id": "step-main-awaken",
+          "title": "Awaken in the Village Approach",
+          "description": "Gather your bearings near the Ruined Village shrine and press inward toward Last Hearth.",
+          "triggerKind": "reach-zone",
+          "targetId": "subzone-village",
+          "nextStepId": "step-main-speak-keeper"
+        },
+        {
+          "id": "step-main-speak-keeper",
+          "title": "Seek the Keeper",
+          "description": "Speak with The Keeper beside the Last Hearth shrine to learn the nature of the Hollowing.",
+          "triggerKind": "talk-npc",
+          "targetId": "npc-keeper",
+          "nextStepId": "step-main-reach-chapel"
+        },
+        {
+          "id": "step-main-reach-chapel",
+          "title": "Reach the Chapel Ruins",
+          "description": "Cross Ruined Village and Ashen Woods to reach the upper Chapel Ruins.",
+          "triggerKind": "reach-zone",
+          "targetId": "subzone-chapel",
+          "nextStepId": "step-main-unlock-crypt"
+        },
+        {
+          "id": "step-main-unlock-crypt",
+          "title": "Unseal the Crypt Lift",
+          "description": "Open the Crypt shortcut gate linking the lower vault back to Last Hearth.",
+          "triggerKind": "open-shortcut",
+          "targetId": "shortcut-crypt-lift",
+          "nextStepId": "step-main-defeat-boss"
+        },
+        {
+          "id": "step-main-defeat-boss",
+          "title": "Break the Hollow Guard",
+          "description": "Descend into the sealed Hollow Crypt arena and defeat The Hollow Guard.",
+          "triggerKind": "defeat-enemy",
+          "targetId": "hollow-guard",
+          "nextStepId": "step-main-return-keeper"
+        },
+        {
+          "id": "step-main-return-keeper",
+          "title": "Return to the Keeper",
+          "description": "Bring word of the Hollow Guard's fall back to The Keeper in Last Hearth.",
+          "triggerKind": "talk-npc",
+          "targetId": "npc-keeper",
+          "nextStepId": null
+        }
+      ]
+    },
+    {
+      "id": "quest-side-echo",
+      "kind": "side",
+      "title": "Echoes of the March",
+      "summary": "The Archivist seeks the inscription of a forgotten stone memorial standing within Ashen Woods.",
+      "rewardCinders": 45,
+      "rewardItemId": "relic-cinder",
+      "startStepId": "step-side-speak-archivist",
+      "steps": [
+        {
+          "id": "step-side-speak-archivist",
+          "title": "Consult the Archivist",
+          "description": "Speak with The Archivist in Last Hearth about the lost records of the March.",
+          "triggerKind": "talk-npc",
+          "targetId": "npc-archivist",
+          "nextStepId": "step-side-inspect-memorial"
+        },
+        {
+          "id": "step-side-inspect-memorial",
+          "title": "Read the Woods Memorial",
+          "description": "Locate and inspect the weathered stone memorial inside Ashen Woods.",
+          "triggerKind": "inspect-landmark",
+          "targetId": "landmark-woods-memorial",
+          "nextStepId": "step-side-return-archivist"
+        },
+        {
+          "id": "step-side-return-archivist",
+          "title": "Return to the Archivist",
+          "description": "Report the recovered inscription to The Archivist in Last Hearth.",
+          "triggerKind": "talk-npc",
+          "targetId": "npc-archivist",
+          "nextStepId": null
+        }
+      ]
+    }
+  ]
+}

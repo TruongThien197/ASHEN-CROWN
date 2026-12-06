@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "region-ashen-march",
+  "name": "Ashen March",
+  "initialSpawnShrineId": "shrine-village",
+  "chunks": [
+    {
+      "id": "hub-last-hearth",
+      "name": "Last Hearth",
+      "kind": "hub",
+      "boundsMin": { "x": -16, "y": -2, "z": -16 },
+      "boundsMax": { "x": 16, "y": 12, "z": 16 },
+      "connectedChunkIds": ["subzone-village", "subzone-woods", "dungeon-crypt"]
+    },
+    {
+      "id": "subzone-village",
+      "name": "Ruined Village",
+      "kind": "subzone",
+      "boundsMin": { "x": 16, "y": -2, "z": -24 },
+      "boundsMax": { "x": 56, "y": 14, "z": 24 },
+      "connectedChunkIds": ["hub-last-hearth", "subzone-woods"]
+    },
+    {
+      "id": "subzone-woods",
+      "name": "Ashen Woods",
+      "kind": "subzone",
+      "boundsMin": { "x": 56, "y": -2, "z": -30 },
+      "boundsMax": { "x": 104, "y": 16, "z": 30 },
+      "connectedChunkIds": ["hub-last-hearth", "subzone-village", "subzone-chapel"]
+    },
+    {
+      "id": "subzone-chapel",
+      "name": "Chapel Ruins",
+      "kind": "subzone",
+      "boundsMin": { "x": 56, "y": -2, "z": 30 },
+      "boundsMax": { "x": 104, "y": 18, "z": 78 },
+      "connectedChunkIds": ["subzone-woods", "dungeon-crypt"]
+    },
+    {
+      "id": "dungeon-crypt",
+      "name": "Hollow Crypt",
+      "kind": "dungeon",
+      "boundsMin": { "x": -16, "y": -12, "z": 16 },
+      "boundsMax": { "x": 56, "y": 10, "z": 78 },
+      "connectedChunkIds": ["hub-last-hearth", "subzone-chapel"],
+      "bossArena": {
+        "center": { "x": 16, "y": -6, "z": 58 },
+        "radiusM": 11,
+        "recoveryDropSafePoint": { "x": 16, "y": -6, "z": 45 }
+      }
+    }
+  ],
+  "shrines": [
+    {
+      "id": "shrine-hearth",
+      "name": "Last Hearth Brazier",
+      "chunkId": "hub-last-hearth",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "spawnFacingRad": 0,
+      "startsUnlocked": false
+    },
+    {
+      "id": "shrine-village",
+      "name": "Outer Village Shrine",
+      "chunkId": "subzone-village",
+      "position": { "x": 20, "y": 0, "z": -14 },
+      "spawnFacingRad": 0.4,
+      "startsUnlocked": true
+    },
+    {
+      "id": "shrine-chapel",
+      "name": "Chapel Courtyard Shrine",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 68, "y": 0, "z": 42 },
+      "spawnFacingRad": 1.57,
+      "startsUnlocked": false
+    },
+    {
+      "id": "shrine-crypt",
+      "name": "Crypt Antechamber Shrine",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 42, "y": -4, "z": 54 },
+      "spawnFacingRad": -1.57,
+      "startsUnlocked": false
+    }
+  ],
+  "shortcuts": [
+    {
+      "id": "shortcut-village-gate",
+      "name": "Village Iron Gate",
+      "chunkId": "subzone-village",
+      "connectsChunks": ["subzone-village", "hub-last-hearth"],
+      "position": { "x": 16, "y": 0, "z": 2 },
+      "unlockFromSide": "subzone-village"
+    },
+    {
+      "id": "shortcut-chapel-bridge",
+      "name": "Chapel Stone Bridge Gate",
+      "chunkId": "subzone-chapel",
+      "connectsChunks": ["subzone-chapel", "subzone-woods"],
+      "position": { "x": 76, "y": 0, "z": 30 },
+      "unlockFromSide": "subzone-chapel"
+    },
+    {
+      "id": "shortcut-crypt-lift",
+      "name": "Crypt Counterweight Lift",
+      "chunkId": "dungeon-crypt",
+      "connectsChunks": ["dungeon-crypt", "hub-last-hearth"],
+      "position": { "x": 8, "y": -4, "z": 20 },
+      "unlockFromSide": "dungeon-crypt"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "landmark-hearth-forge",
+      "name": "Last Hearth Forge Flame",
+      "chunkId": "hub-last-hearth",
+      "position": { "x": 5, "y": 1, "z": -2 },
+      "inspectable": false
+    },
+    {
+      "id": "landmark-woods-tree",
+      "name": "Giant Twisted Ash Tree",
+      "chunkId": "subzone-woods",
+      "position": { "x": 78, "y": 0, "z": 0 },
+      "inspectable": false
+    },
+    {
+      "id": "landmark-woods-memorial",
+      "name": "Weathered Warden Memorial",
+      "chunkId": "subzone-woods",
+      "position": { "x": 82, "y": 0, "z": 12 },
+      "inspectable": true
+    },
+    {
+      "id": "landmark-chapel-tower",
+      "name": "Shattered Chapel Spire",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 88, "y": 0, "z": 58 },
+      "inspectable": false
+    }
+  ],
+  "pickups": [
+    {
+      "id": "pickup-chapel-warden-relic",
+      "itemId": "relic-warden",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 92, "y": 0, "z": 62 },
+      "quantity": 1
+    },
+    {
+      "id": "pickup-woods-balm",
+      "itemId": "balm-ash",
+      "chunkId": "subzone-woods",
+      "position": { "x": 74, "y": 0, "z": -16 },
+      "quantity": 1
+    },
+    {
+      "id": "pickup-crypt-balm",
+      "itemId": "balm-ash",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 34, "y": -4, "z": 46 },
+      "quantity": 1
+    }
+  ],
+  "spawns": [
+    {
+      "id": "spawn-village-soldier-1",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-village",
+      "position": { "x": 28, "y": 0, "z": -6 },
+      "patrolRadiusM": 3.5,
+      "isOnboardingFirstEncounter": true
+    },
+    {
+      "id": "spawn-village-soldier-2",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-village",
+      "position": { "x": 38, "y": 0, "z": 6 },
+      "patrolRadiusM": 4.0
+    },
+    {
+      "id": "spawn-village-soldier-3",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-village",
+      "position": { "x": 46, "y": 0, "z": -8 },
+      "patrolRadiusM": 4.0
+    },
+    {
+      "id": "spawn-woods-soldier-1",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-woods",
+      "position": { "x": 66, "y": 0, "z": -8 },
+      "patrolRadiusM": 4.5
+    },
+    {
+      "id": "spawn-woods-soldier-2",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-woods",
+      "position": { "x": 86, "y": 0, "z": 6 },
+      "patrolRadiusM": 4.5
+    },
+    {
+      "id": "spawn-woods-hound-1",
+      "enemyId": "ash-hound",
+      "chunkId": "subzone-woods",
+      "position": { "x": 68, "y": 0, "z": 10 },
+      "patrolRadiusM": 5.5
+    },
+    {
+      "id": "spawn-woods-hound-2",
+      "enemyId": "ash-hound",
+      "chunkId": "subzone-woods",
+      "position": { "x": 80, "y": 0, "z": -12 },
+      "patrolRadiusM": 5.5
+    },
+    {
+      "id": "spawn-woods-hound-3",
+      "enemyId": "ash-hound",
+      "chunkId": "subzone-woods",
+      "position": { "x": 92, "y": 0, "z": 16 },
+      "patrolRadiusM": 5.0
+    },
+    {
+      "id": "spawn-chapel-soldier-1",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 72, "y": 0, "z": 52 },
+      "patrolRadiusM": 4.0
+    },
+    {
+      "id": "spawn-chapel-soldier-2",
+      "enemyId": "hollow-soldier",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 84, "y": 0, "z": 44 },
+      "patrolRadiusM": 4.0
+    },
+    {
+      "id": "spawn-chapel-elite-1",
+      "enemyId": "fallen-knight",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 88, "y": 0, "z": 60 },
+      "patrolRadiusM": 3.5
+    },
+    {
+      "id": "spawn-crypt-soldier-1",
+      "enemyId": "hollow-soldier",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 46, "y": -4, "z": 62 },
+      "patrolRadiusM": 3.5
+    },
+    {
+      "id": "spawn-crypt-soldier-2",
+      "enemyId": "hollow-soldier",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 28, "y": -5, "z": 48 },
+      "patrolRadiusM": 3.5
+    },
+    {
+      "id": "spawn-crypt-hound-1",
+      "enemyId": "ash-hound",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 38, "y": -4, "z": 38 },
+      "patrolRadiusM": 4.5
+    },
+    {
+      "id": "spawn-crypt-hound-2",
+      "enemyId": "ash-hound",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 20, "y": -4, "z": 30 },
+      "patrolRadiusM": 4.5
+    },
+    {
+      "id": "spawn-crypt-boss-1",
+      "enemyId": "hollow-guard",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 16, "y": -6, "z": 62 },
+      "patrolRadiusM": 0
+    }
+  ],
+  "navNodes": [
+    {
+      "id": "nav-hearth-center",
+      "chunkId": "hub-last-hearth",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "clearanceRadiusM": 2.5,
+      "neighborIds": ["nav-hearth-east", "nav-hearth-north"]
+    },
+    {
+      "id": "nav-hearth-east",
+      "chunkId": "hub-last-hearth",
+      "position": { "x": 12, "y": 0, "z": 2 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-hearth-center", "nav-village-gate"]
+    },
+    {
+      "id": "nav-hearth-north",
+      "chunkId": "hub-last-hearth",
+      "position": { "x": 6, "y": 0, "z": 12 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-hearth-center", "nav-crypt-lift"]
+    },
+    {
+      "id": "nav-village-shrine",
+      "chunkId": "subzone-village",
+      "position": { "x": 20, "y": 0, "z": -14 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-village-mid"]
+    },
+    {
+      "id": "nav-village-mid",
+      "chunkId": "subzone-village",
+      "position": { "x": 34, "y": 0, "z": -2 },
+      "clearanceRadiusM": 2.5,
+      "neighborIds": ["nav-village-shrine", "nav-village-gate", "nav-village-east"]
+    },
+    {
+      "id": "nav-village-gate",
+      "chunkId": "subzone-village",
+      "position": { "x": 18, "y": 0, "z": 2 },
+      "clearanceRadiusM": 1.8,
+      "neighborIds": ["nav-village-mid", "nav-hearth-east"]
+    },
+    {
+      "id": "nav-village-east",
+      "chunkId": "subzone-village",
+      "position": { "x": 52, "y": 0, "z": 0 },
+      "clearanceRadiusM": 2.2,
+      "neighborIds": ["nav-village-mid", "nav-woods-west"]
+    },
+    {
+      "id": "nav-woods-west",
+      "chunkId": "subzone-woods",
+      "position": { "x": 60, "y": 0, "z": 0 },
+      "clearanceRadiusM": 2.2,
+      "neighborIds": ["nav-village-east", "nav-woods-center"]
+    },
+    {
+      "id": "nav-woods-center",
+      "chunkId": "subzone-woods",
+      "position": { "x": 78, "y": 0, "z": 4 },
+      "clearanceRadiusM": 2.5,
+      "neighborIds": ["nav-woods-west", "nav-woods-north"]
+    },
+    {
+      "id": "nav-woods-north",
+      "chunkId": "subzone-woods",
+      "position": { "x": 76, "y": 0, "z": 26 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-woods-center", "nav-chapel-south"]
+    },
+    {
+      "id": "nav-chapel-south",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 76, "y": 0, "z": 34 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-woods-north", "nav-chapel-courtyard"]
+    },
+    {
+      "id": "nav-chapel-courtyard",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 82, "y": 0, "z": 54 },
+      "clearanceRadiusM": 2.5,
+      "neighborIds": ["nav-chapel-south", "nav-chapel-crypt-entry"]
+    },
+    {
+      "id": "nav-chapel-crypt-entry",
+      "chunkId": "subzone-chapel",
+      "position": { "x": 58, "y": -2, "z": 56 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-chapel-courtyard", "nav-crypt-entry"]
+    },
+    {
+      "id": "nav-crypt-entry",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 44, "y": -4, "z": 54 },
+      "clearanceRadiusM": 2.0,
+      "neighborIds": ["nav-chapel-crypt-entry", "nav-crypt-hall", "nav-crypt-lift"]
+    },
+    {
+      "id": "nav-crypt-lift",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 10, "y": -4, "z": 22 },
+      "clearanceRadiusM": 1.8,
+      "neighborIds": ["nav-crypt-entry", "nav-hearth-north"]
+    },
+    {
+      "id": "nav-crypt-hall",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 16, "y": -6, "z": 45 },
+      "clearanceRadiusM": 2.2,
+      "neighborIds": ["nav-crypt-entry", "nav-crypt-arena"]
+    },
+    {
+      "id": "nav-crypt-arena",
+      "chunkId": "dungeon-crypt",
+      "position": { "x": 16, "y": -6, "z": 58 },
+      "clearanceRadiusM": 5.0,
+      "neighborIds": ["nav-crypt-hall"]
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "schemaVersion": 1,
+      "id": "AC-HERO-01",
+      "category": "character",
+      "description": "Masked Ashen Knight hero, 1.85m, layered plate, tapered hood/cape, asymmetric broken left pauldron",
+      "generatorVersion": "0.1.0",
+      "seed": 1001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.9, "heightM": 1.85, "depthM": 0.6 },
+      "triangleBudgets": { "lod0": 5736, "lod1": 3092, "lod2": 1860 },
+      "lods": [
+        { "level": 0, "maxTriangles": 5736, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 3092, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 1860, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 27962026,
+      "hash": "generated:ac-hero-01-m0-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Ashen Knight L0/L1/L2 (5736/3092/1860 tris) + procedural PBR materials; generated in M0-04."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-EN-SOLDIER",
+      "category": "enemy",
+      "description": "Hollow Soldier, 1.8m, broken helmet and ragged tunic",
+      "generatorVersion": "0.1.0",
+      "seed": 2001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.85, "heightM": 1.8, "depthM": 0.55 },
+      "triangleBudgets": { "lod0": 2932, "lod1": 1468, "lod2": 932 },
+      "lods": [
+        { "level": 0, "maxTriangles": 2932, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 1468, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 932, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-en-soldier-m3-02-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Hollow Soldier L0/L1/L2 (2932/1468/932 tris) + sword/shield + PBR rust/cloth maps; generated in M3-02."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-EN-HOUND",
+      "category": "enemy",
+      "description": "Ash Hound quadruped, 1.1m shoulder height, angular skeletal rib silhouette",
+      "generatorVersion": "0.1.0",
+      "seed": 2002,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.7, "heightM": 1.1, "depthM": 1.45 },
+      "triangleBudgets": { "lod0": 1588, "lod1": 1280, "lod2": 976 },
+      "lods": [
+        { "level": 0, "maxTriangles": 1588, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 1280, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 976, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-en-hound-m3-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Ash Hound quadruped L0/L1/L2 (1588/1280/976 tris) + bone/hide/fissure PBR maps; generated in M3-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-EN-ELITE",
+      "category": "enemy",
+      "description": "Fallen Knight elite, 2.05m, wider armor and raised crown crest",
+      "generatorVersion": "0.1.0",
+      "seed": 2003,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 1.05, "heightM": 2.05, "depthM": 0.65 },
+      "triangleBudgets": { "lod0": 4268, "lod1": 2100, "lod2": 1240 },
+      "lods": [
+        { "level": 0, "maxTriangles": 4268, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 2100, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 1240, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-en-elite-m3-02-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Fallen Knight elite L0/L1/L2 (4268/2100/1240 tris) + greatsword/kite shield/crest; generated in M3-02."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-BOSS-01",
+      "category": "boss",
+      "description": "The Hollow Guard boss, 3.2m, broad shield, crown-like helm, removable phase armor plates",
+      "generatorVersion": "0.1.0",
+      "seed": 3001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 1.7, "heightM": 3.2, "depthM": 1.1 },
+      "triangleBudgets": { "lod0": 55000, "lod1": 25000, "lod2": 10000 },
+      "lods": [
+        { "level": 0, "maxTriangles": 55000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 25000, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 10000, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 27962026,
+      "hash": "generated:ac-boss-01-m6-01-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "3.2m Hollow Guard L0/L1/L2 (4688/2296/1376 body tris + halberd 336/200/160 + shield 816/344/140), 24-bone scaled humanoid rig, removable Phase-2 plates, glowing curse fissures, Phase-3 crown aura, 13 clips; M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-NPC-KEEPER",
+      "category": "npc",
+      "description": "The Keeper, 1.75m masked humanoid with lantern mantle",
+      "generatorVersion": "0.1.0",
+      "seed": 4001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.85, "heightM": 1.75, "depthM": 0.55 },
+      "triangleBudgets": { "lod0": 12000, "lod1": 5000, "lod2": 2000 },
+      "lods": [
+        { "level": 0, "maxTriangles": 12000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 5000, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 2000, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-npc-keeper-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural 1.75m masked Keeper with leather lantern mantle, hooded robe, 3-tine staff & ember lantern cage (L0/L1/L2 <= 12000/5000/2000 tris) + shared PBR NPC maps; generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-NPC-SMITH",
+      "category": "npc",
+      "description": "The Smith, 1.85m masked forgemaster with apron and hammer",
+      "generatorVersion": "0.1.0",
+      "seed": 4002,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.95, "heightM": 1.85, "depthM": 0.6 },
+      "triangleBudgets": { "lod0": 12000, "lod1": 5000, "lod2": 2000 },
+      "lods": [
+        { "level": 0, "maxTriangles": 12000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 5000, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 2000, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-npc-smith-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural 1.85m masked Smith with forged pauldrons, leather apron, helm crest & ember forging hammer (L0/L1/L2 <= 12000/5000/2000 tris) + shared PBR NPC maps; generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-NPC-ARCHIVIST",
+      "category": "npc",
+      "description": "The Archivist, 1.7m masked scholar with hood and bound tome",
+      "generatorVersion": "0.1.0",
+      "seed": 4003,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.8, "heightM": 1.7, "depthM": 0.55 },
+      "triangleBudgets": { "lod0": 12000, "lod1": 5000, "lod2": 2000 },
+      "lods": [
+        { "level": 0, "maxTriangles": 12000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 5000, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 2000, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-npc-archivist-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural 1.70m masked Archivist with hooded robe, diagonal scroll sash, parchment tubes & bound ember tome (L0/L1/L2 <= 12000/5000/2000 tris) + shared PBR NPC maps; generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-WPN-SWORD",
+      "category": "weapon",
+      "description": "Ashen Longsword, 1.05m beveled blade and crossguard",
+      "generatorVersion": "0.1.0",
+      "seed": 5001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.22, "heightM": 1.05, "depthM": 0.06 },
+      "triangleBudgets": { "lod0": 768, "lod1": 488, "lod2": 284 },
+      "lods": [
+        { "level": 0, "maxTriangles": 768, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 488, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 284, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-wpn-sword-m0-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Ashen Longsword L0/L1/L2 (768/488/284 tris); generated in M0-04."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-WPN-SHIELD",
+      "category": "weapon",
+      "description": "Iron Kite Shield, 0.65m extruded rim and boss",
+      "generatorVersion": "0.1.0",
+      "seed": 5002,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 0.48, "heightM": 0.65, "depthM": 0.1 },
+      "triangleBudgets": { "lod0": 1072, "lod1": 544, "lod2": 244 },
+      "lods": [
+        { "level": 0, "maxTriangles": 1072, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 544, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 244, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-wpn-shield-m0-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Procedural Iron Heater Shield L0/L1/L2 (1072/544/244 tris); generated in M0-04."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-RIG-HUMAN",
+      "category": "rig",
+      "description": "Shared humanoid joint schema <= 32 bones including 3-bone cape chain",
+      "generatorVersion": "0.1.0",
+      "seed": 6001,
+      "method": "authored-json",
+      "format": "json-rig",
+      "dimensions": { "jointCount": 24, "maxJoints": 32 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 0,
+      "hash": "generated:ac-rig-human-m0-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-rig-schema",
+        "notes": "24-bone humanoid rig (<= 32 joints) + weapon/shield sockets; generated in M0-04."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-RIG-HOUND",
+      "category": "rig",
+      "description": "Quadruped hound bone hierarchy <= 24 joints",
+      "generatorVersion": "0.1.0",
+      "seed": 6002,
+      "method": "authored-json",
+      "format": "json-rig",
+      "dimensions": { "jointCount": 22, "maxJoints": 24 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 0,
+      "hash": "generated:ac-rig-hound-m3-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-rig-schema",
+        "notes": "22-bone quadruped Ash Hound rig (<= 24 joints) + jaw bite socket; generated in M3-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-AN-HERO",
+      "category": "animation",
+      "description": "Hero locomotion, combat, guard, parry, dodge, skill, heal, and death pose curves",
+      "generatorVersion": "0.1.0",
+      "seed": 6101,
+      "method": "authored-json",
+      "format": "json-clip",
+      "dimensions": { "clipCount": 17 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 0,
+      "hash": "generated:ac-an-hero-m2-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-pose-curve-author",
+        "notes": "17 authored hero clips (4 locomotion: idle/walk/run/sprint + 13 combat/defense/skill/heal/stagger/death) on 24-bone humanoid rig; M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-AN-ENEMY",
+      "category": "animation",
+      "description": "Enemy and boss patrol, chase, telegraph, active, recover, stagger, death pose curves",
+      "generatorVersion": "0.1.0",
+      "seed": 6102,
+      "method": "authored-json",
+      "format": "json-clip",
+      "dimensions": { "clipCount": 30 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 0,
+      "hash": "generated:ac-an-enemy-m6-01-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-pose-curve-author",
+        "notes": "30 authored enemy/boss clips (10 enemy humanoid + 7 quadruped Ash Hound + 13 Hollow Guard boss clips); M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-TERRAIN",
+      "category": "environment",
+      "description": "Seeded chunk terrain meshes across hub, 3 subzones, and crypt floor",
+      "generatorVersion": "0.1.0",
+      "seed": 7001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "chunkSizeM": 32 },
+      "triangleBudgets": { "lod0": 16000, "lod1": 8000, "lod2": 3000 },
+      "lods": [
+        { "level": 0, "maxTriangles": 16000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 8000, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 3000, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 22369621,
+      "hash": "generated:ac-env-terrain-m4-02-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Seeded lane terrain (ruined-lane.ts) + full 5-chunk terrain/slabs/ramps (surface-subzones.ts, hub-and-crypt.ts) with procedural PBR maps; M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-WALL",
+      "category": "environment",
+      "description": "Modular stone walls, broken arches, pillars, doorways, and stair variants (1-4m)",
+      "generatorVersion": "0.1.0",
+      "seed": 7002,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 4.0, "heightM": 4.0, "depthM": 1.0 },
+      "triangleBudgets": { "lod0": 3000, "lod1": 1400, "lod2": 600 },
+      "lods": [
+        { "level": 0, "maxTriangles": 3000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 1400, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 600, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 22369621,
+      "hash": "generated:ac-env-wall-m4-02-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Broken stone walls, Gothic arches, pillars, stairs & perimeter masonry across lane/hub/subzones (ruined-lane.ts, surface-subzones.ts, hub-and-crypt.ts); M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-HOUSE",
+      "category": "environment",
+      "description": "Ruined timber house, roof, and hearth forge modules (3-8m)",
+      "generatorVersion": "0.1.0",
+      "seed": 7003,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 6.0, "heightM": 5.5, "depthM": 8.0 },
+      "triangleBudgets": { "lod0": 8000, "lod1": 3600, "lod2": 1400 },
+      "lods": [
+        { "level": 0, "maxTriangles": 8000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 3600, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 1400, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-house-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Modular ruined-cottage & hearth-forge buildings (stone plinth/walls, timber rafters, pitched slate roof, chimney) across L0/L1/L2 <= 8000/3600/1400 tris + PBR wood/slate/stone maps; generated in M4-02."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-TREE",
+      "category": "environment",
+      "description": "Three twisted ash tree profiles (4-10m) with tapered branches and foliage cards",
+      "generatorVersion": "0.1.0",
+      "seed": 7004,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 4.5, "heightM": 10.0, "depthM": 4.5 },
+      "triangleBudgets": { "lod0": 5000, "lod1": 2400, "lod2": 900 },
+      "lods": [
+        { "level": 0, "maxTriangles": 5000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 2400, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 900, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-tree-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Three twisted ash tree profiles (5.2-8.6m) with fluted trunk lofts, buttress roots, crooked boughs & alpha-tested foliage card clusters across L0/L1/L2 <= 5000/2400/900 tris; generated in M4-02."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-GROUND",
+      "category": "environment",
+      "description": "Rocks, grass tufts, roots, rubble clusters, and grave markers via chunk thin instances",
+      "generatorVersion": "0.1.0",
+      "seed": 7005,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 1.5, "heightM": 1.2, "depthM": 1.5 },
+      "triangleBudgets": { "lod0": 1000, "lod1": 450, "lod2": 180 },
+      "lods": [
+        { "level": 0, "maxTriangles": 1000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 450, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 180, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-ground-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Five ground scatter archetypes (rock, grass-tuft, root, rubble-cluster, grave-marker) deployed via thinInstanceSetBuffer across L0/L1/L2 <= 1000/450/180 tris; generated in M4-02."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-SHRINE",
+      "category": "environment",
+      "description": "Ember Shrine stone ring and glowing ember brazier (0.8-1.5m)",
+      "generatorVersion": "0.1.0",
+      "seed": 7006,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 1.4, "heightM": 1.5, "depthM": 1.4 },
+      "triangleBudgets": { "lod0": 3200, "lod1": 1500, "lod2": 600 },
+      "lods": [
+        { "level": 0, "maxTriangles": 3200, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 1500, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 600, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-shrine-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Ember Shrine stepped stone ring, fluted pedestal, 3-tine iron crown brazier, ember coal core & toggleable flame across L0/L1/L2 <= 3200/1500/600 tris; generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-CRYPT",
+      "category": "environment",
+      "description": "Hollow Crypt vault arches, altar, and 11m boss arena modules",
+      "generatorVersion": "0.1.0",
+      "seed": 7007,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 6.0, "heightM": 6.0, "depthM": 6.0 },
+      "triangleBudgets": { "lod0": 5000, "lod1": 2400, "lod2": 900 },
+      "lods": [
+        { "level": 0, "maxTriangles": 5000, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 2400, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 900, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-crypt-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Hollow Crypt vault rib arches, multi-level stone slabs/ramps, sarcophagi, balm altar & 11m boss arena dais with 8 veil-rune obelisks (L0/L1/L2 <= 5000/2400/900 tris/module); generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-ENV-GATES",
+      "category": "environment",
+      "description": "Three hinged shortcut gates and counterweight lift assembly",
+      "generatorVersion": "0.1.0",
+      "seed": 7008,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "widthM": 3.2, "heightM": 3.8, "depthM": 0.5 },
+      "triangleBudgets": { "lod0": 3500, "lod1": 1600, "lod2": 600 },
+      "lods": [
+        { "level": 0, "maxTriangles": 3500, "screenThresholdPx": 180 },
+        { "level": 1, "maxTriangles": 1600, "screenThresholdPx": 70 },
+        { "level": 2, "maxTriangles": 600, "screenThresholdPx": 0 }
+      ],
+      "textureBytes": 5592405,
+      "hash": "generated:ac-env-gates-m4-02-03-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-babylon-mesh-builder",
+        "notes": "Three animated wrought-iron portcullis shortcut gates (village, chapel bridge & counterweight crypt lift) across L0/L1/L2 <= 3500/1600/600 tris; generated in M4-03."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-VFX-01",
+      "category": "vfx",
+      "description": "Ash, fog cards, ember fire, parry sparks, sword trail, curse ring, and phase fissure VFX",
+      "generatorVersion": "0.1.0",
+      "seed": 8001,
+      "method": "procedural-ts",
+      "format": "babylon-mesh",
+      "dimensions": { "atlasSizePx": 64, "particleCapacity": 940 },
+      "triangleBudgets": { "lod0": 54, "lod1": 36, "lod2": 18 },
+      "lods": [],
+      "textureBytes": 1398101,
+      "hash": "generated:ac-vfx-01-m6-01-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-vfx-atlas-generator",
+        "notes": "Ember/ash/fog/light-shaft VFX (ember-vfx.ts), sword trail/sparks/unblockable glyph (combat-vfx.ts), and boss arena seal/curse ring/phase fissures (boss-vfx.ts); M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-UI-01",
+      "category": "ui",
+      "description": "Original SVG emblem, gothic editorial dividers, and 64x64 icons for 10 items and 12 skill nodes",
+      "generatorVersion": "0.1.0",
+      "seed": 9001,
+      "method": "procedural-svg",
+      "format": "svg-atlas",
+      "dimensions": { "menuWidthPx": 1920, "menuHeightPx": 1080, "iconSizePx": 64 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 11059200,
+      "hash": "generated:ac-ui-01-m5-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-svg-icon-generator",
+        "notes": "Gothic editorial tokens, SVG emblem/HUD icons, and full 03-UI-UX-SPEC React DOM screen suite (boot, menu, HUD, pause, RPG panels, modals, completion); M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "AC-AUDIO-01",
+      "category": "audio",
+      "description": "Original Web Audio synthesized SFX (steps, swing, hit, parry, dodge, heal, fire, boss pulses, UI) and zone ambience",
+      "generatorVersion": "0.1.0",
+      "seed": 9501,
+      "method": "procedural-webaudio",
+      "format": "webaudio-synth",
+      "dimensions": { "sampleRateHz": 44100 },
+      "triangleBudgets": { "lod0": 0, "lod1": 0, "lod2": 0 },
+      "lods": [],
+      "textureBytes": 0,
+      "hash": "generated:ac-audio-01-m2-04-v1",
+      "provenance": {
+        "author": "ashen-crown-code-pipeline",
+        "source": "original-procedural",
+        "createdAt": "2026-12-04",
+        "prompt": null,
+        "tool": "internal-webaudio-synthesizer",
+        "notes": "Mono 44.1kHz Web Audio synthesizer (web-audio-engine.ts): 16-voice priority SFX (parry, telegraph, combat, footsteps, UI) + zone ambience & bus controls; M7-01 audited."
+      },
+      "rightsStatus": "original-internal",
+      "status": "validated"
+    }
+  ]
+}

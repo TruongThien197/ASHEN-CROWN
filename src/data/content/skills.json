@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "nodes": [
+    {
+      "id": "skill-v1",
+      "branch": "vanguard",
+      "name": "Vanguard's Edge",
+      "description": "Increases light attack damage by 8%.",
+      "cost": 1,
+      "prerequisiteIds": [],
+      "effect": {
+        "kind": "lightDamagePct",
+        "value": 8
+      }
+    },
+    {
+      "id": "skill-v2",
+      "branch": "vanguard",
+      "name": "Crushing Follow-Through",
+      "description": "Increases heavy attack damage by 10%.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-v1"],
+      "effect": {
+        "kind": "heavyDamagePct",
+        "value": 10
+      }
+    },
+    {
+      "id": "skill-v3",
+      "branch": "vanguard",
+      "name": "Shattering Blow",
+      "description": "Increases poise damage dealt across all attacks by 10%.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-v2"],
+      "effect": {
+        "kind": "poiseDamagePct",
+        "value": 10
+      }
+    },
+    {
+      "id": "skill-v4",
+      "branch": "vanguard",
+      "name": "Ashen Strike",
+      "description": "Unlocks the Ashen Strike active skill (key 1).",
+      "cost": 1,
+      "prerequisiteIds": ["skill-v1"],
+      "effect": {
+        "kind": "unlockActiveSkill",
+        "value": 1,
+        "activeSkillId": "ashen-strike"
+      }
+    },
+    {
+      "id": "skill-w1",
+      "branch": "warden",
+      "name": "Iron Stance",
+      "description": "Reduces stamina drained while guarding by 10%.",
+      "cost": 1,
+      "prerequisiteIds": [],
+      "effect": {
+        "kind": "guardStaminaCostPct",
+        "value": -10
+      }
+    },
+    {
+      "id": "skill-w2",
+      "branch": "warden",
+      "name": "Kindled Draught",
+      "description": "Increases Ember Flask and balm healing by 8 HP.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-w1"],
+      "effect": {
+        "kind": "healAmountFlat",
+        "value": 8
+      }
+    },
+    {
+      "id": "skill-w3",
+      "branch": "warden",
+      "name": "Fleet Step",
+      "description": "Reduces dodge stamina cost by 3.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-w2"],
+      "effect": {
+        "kind": "dodgeStaminaCostFlat",
+        "value": -3
+      }
+    },
+    {
+      "id": "skill-w4",
+      "branch": "warden",
+      "name": "Ember Shield",
+      "description": "Unlocks the Ember Shield active skill (key 2).",
+      "cost": 1,
+      "prerequisiteIds": ["skill-w1"],
+      "effect": {
+        "kind": "unlockActiveSkill",
+        "value": 1,
+        "activeSkillId": "ember-shield"
+      }
+    },
+    {
+      "id": "skill-a1",
+      "branch": "ashbound",
+      "name": "Ember Conduit",
+      "description": "Grants +2 additional Resonance on every landed strike.",
+      "cost": 1,
+      "prerequisiteIds": [],
+      "effect": {
+        "kind": "resonanceOnHitFlat",
+        "value": 2
+      }
+    },
+    {
+      "id": "skill-a2",
+      "branch": "ashbound",
+      "name": "Riposte Spark",
+      "description": "Grants +5 additional Resonance on parry.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-a1"],
+      "effect": {
+        "kind": "parryResonanceFlat",
+        "value": 5
+      }
+    },
+    {
+      "id": "skill-a3",
+      "branch": "ashbound",
+      "name": "Tempered Flame",
+      "description": "Reduces active skill Resonance cost by 5.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-a2"],
+      "effect": {
+        "kind": "skillResonanceCostFlat",
+        "value": -5
+      }
+    },
+    {
+      "id": "skill-a4",
+      "branch": "ashbound",
+      "name": "Kindled Surge",
+      "description": "Increases active skill damage by 10%.",
+      "cost": 1,
+      "prerequisiteIds": ["skill-a3"],
+      "effect": {
+        "kind": "skillDamagePct",
+        "value": 10
+      }
+    }
+  ],
+  "activeSkills": [
+    {
+      "id": "ashen-strike",
+      "name": "Ashen Strike",
+      "description": "Channel gathered Resonance into a lunging ember cleave dealing 2.2x damage and heavy poise shock.",
+      "unlockNodeId": "skill-v4",
+      "attackId": "player-ashen-strike",
+      "staminaCost": 20,
+      "resonanceCost": 40,
+      "damageMultiplier": 2.2,
+      "poiseDamage": 45,
+      "absorbAmount": 0,
+      "durationMs": 0,
+      "startupMs": 250,
+      "activeMs": 140,
+      "recoveryMs": 450,
+      "cooldownMs": 0
+    },
+    {
+      "id": "ember-shield",
+      "name": "Ember Shield",
+      "description": "Manifest a protective shell of ember ward that absorbs up to 35 incoming damage for 4 seconds.",
+      "unlockNodeId": "skill-w4",
+      "attackId": "player-ember-shield",
+      "staminaCost": 10,
+      "resonanceCost": 50,
+      "damageMultiplier": 0,
+      "poiseDamage": 0,
+      "absorbAmount": 35,
+      "durationMs": 4000,
+      "startupMs": 150,
+      "activeMs": 100,
+      "recoveryMs": 300,
+      "cooldownMs": 0
+    }
+  ]
+}

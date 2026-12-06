@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "activeMilestone": "M0-07",
+  "qaScenePerfMetrics": {
+    "required": true,
+    "notApplicable": false,
+    "reason": "M0-07 integrated hero + ruined lane + lighting + VFX + UI HUD feasibility perf metrics active.",
+    "metricsPath": "evidence/M0/M0-07/perf.json"
+  },
+  "bundleBudgets": {
+    "maxInitialTransferBytes": 20971520,
+    "maxTotalTransferBytes": 62914560,
+    "maxPerChunkBytes": 8388608
+  }
+}

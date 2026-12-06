@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "sword-ashen",
+      "kind": "weapon",
+      "name": "Ashen Longsword",
+      "description": "Tempered iron blade scarred by the First Flame. Balanced for deliberate strikes and ripostes.",
+      "slot": "weapon",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "baseDamage": 18
+      }
+    },
+    {
+      "id": "shield-iron",
+      "kind": "shield",
+      "name": "Iron Kite Shield",
+      "description": "Riveted ward shield capable of turning blades within a frontal guard arc.",
+      "slot": "shield",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "guardDamageReduction": 0.8,
+        "guardArcDeg": 60
+      }
+    },
+    {
+      "id": "helm-ashen",
+      "kind": "armor",
+      "name": "Ashen Knight Helm",
+      "description": "Layered steel helm with an inset dark visor forged to seal the Hollowed face.",
+      "slot": "helm",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "defense": 8
+      }
+    },
+    {
+      "id": "chest-ashen",
+      "kind": "armor",
+      "name": "Ashen Cuirass",
+      "description": "Etched chestplate with an asymmetric broken left pauldron.",
+      "slot": "chest",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "defense": 12
+      }
+    },
+    {
+      "id": "greaves-ashen",
+      "kind": "armor",
+      "name": "Ashen Greaves",
+      "description": "Articulated thigh and shin plates worn thin by ash and marsh mud.",
+      "slot": "greaves",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "defense": 5
+      }
+    },
+    {
+      "id": "cloak-ashen",
+      "kind": "armor",
+      "name": "Tattered Cinder Cloak",
+      "description": "Heavy weathered hood and mantle stitched with fading ember thread.",
+      "slot": "cloak",
+      "starter": true,
+      "maxStack": 1,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "defense": 0
+      }
+    },
+    {
+      "id": "flask-ember",
+      "kind": "consumable",
+      "name": "Ember Flask",
+      "description": "Crowned vessel of condensed hearthfire. Refills up to 3 charges upon resting at an Ember Shrine.",
+      "slot": null,
+      "starter": true,
+      "maxStack": 3,
+      "acquisitionId": "starter-loadout",
+      "modifiers": {
+        "healAmount": 45,
+        "maxCharges": 3
+      }
+    },
+    {
+      "id": "relic-warden",
+      "kind": "relic",
+      "name": "Warden's Seal",
+      "description": "Weathered bronze sigil recovered from the Chapel Ruins. Reinforces armor against heavy blows.",
+      "slot": "relic",
+      "starter": false,
+      "maxStack": 1,
+      "acquisitionId": "pickup-chapel-warden-relic",
+      "modifiers": {
+        "defense": 5
+      }
+    },
+    {
+      "id": "relic-cinder",
+      "kind": "relic",
+      "name": "Cinder Echo",
+      "description": "Warm ash-glass medallion entrusted by the Archivist. Sharpens every strike with lingering flame.",
+      "slot": "relic",
+      "starter": false,
+      "maxStack": 1,
+      "acquisitionId": "quest-side-echo-reward",
+      "modifiers": {
+        "damageMultiplier": 1.08
+      }
+    },
+    {
+      "id": "balm-ash",
+      "kind": "consumable",
+      "name": "Ash Balm",
+      "description": "Pressed moss and ember-salve poultice. Consumed on use to mend 25 HP.",
+      "slot": null,
+      "starter": false,
+      "maxStack": 2,
+      "acquisitionId": "world-pickup-balm",
+      "modifiers": {
+        "healAmount": 25
+      }
+    }
+  ]
+}

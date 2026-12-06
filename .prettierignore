@@ -1,0 +1,14 @@
+dist/
+/evidence/
+/media/
+public/assets/generated/*.bin
+public/havok/
+playwright-report/
+test-results/
+package-lock.json
+/docs/
+/art/
+/AGENTS.md
+/HANDOFF-PROMPT.md
+/MANIFEST.json
+/RESEARCH-BRIEF.md

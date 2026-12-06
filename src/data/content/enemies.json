@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "enemies": [
+    {
+      "id": "hollow-soldier",
+      "name": "Hollow Soldier",
+      "tier": "basic",
+      "hp": 65,
+      "defense": 10,
+      "baseDamage": 18,
+      "poise": 35,
+      "staggerDurationMs": 650,
+      "rewardCinders": 18,
+      "heightM": 1.8,
+      "radiusM": 0.38,
+      "perceptionM": 10,
+      "sprintHearingM": 5,
+      "leashM": 20,
+      "rigId": "AC-RIG-HUMAN",
+      "assetId": "AC-EN-SOLDIER",
+      "attackIds": ["soldier-slash"],
+      "canGuard": true,
+      "canPatrol": true,
+      "canFlank": false
+    },
+    {
+      "id": "ash-hound",
+      "name": "Ash Hound",
+      "tier": "basic",
+      "hp": 42,
+      "defense": 0,
+      "baseDamage": 14,
+      "poise": 22,
+      "staggerDurationMs": 650,
+      "rewardCinders": 14,
+      "heightM": 1.1,
+      "radiusM": 0.42,
+      "perceptionM": 10,
+      "sprintHearingM": 5,
+      "leashM": 20,
+      "rigId": "AC-RIG-HOUND",
+      "assetId": "AC-EN-HOUND",
+      "attackIds": ["hound-pounce"],
+      "canGuard": false,
+      "canPatrol": true,
+      "canFlank": true
+    },
+    {
+      "id": "fallen-knight",
+      "name": "Fallen Knight",
+      "tier": "elite",
+      "hp": 150,
+      "defense": 25,
+      "baseDamage": 28,
+      "poise": 75,
+      "staggerDurationMs": 450,
+      "rewardCinders": 60,
+      "heightM": 2.05,
+      "radiusM": 0.45,
+      "perceptionM": 10,
+      "sprintHearingM": 5,
+      "leashM": 20,
+      "rigId": "AC-RIG-HUMAN",
+      "assetId": "AC-EN-ELITE",
+      "attackIds": ["elite-sweep", "elite-overhead"],
+      "canGuard": true,
+      "canPatrol": true,
+      "canFlank": false
+    },
+    {
+      "id": "hollow-guard",
+      "name": "The Hollow Guard",
+      "tier": "boss",
+      "hp": 520,
+      "defense": 30,
+      "baseDamage": 32,
+      "poise": 120,
+      "staggerDurationMs": 900,
+      "rewardCinders": 150,
+      "heightM": 3.2,
+      "radiusM": 0.75,
+      "perceptionM": 12,
+      "sprintHearingM": 5,
+      "leashM": 11,
+      "rigId": "AC-RIG-HUMAN",
+      "assetId": "AC-BOSS-01",
+      "attackIds": [
+        "boss-sweep",
+        "boss-shield-bash",
+        "boss-overhead",
+        "boss-combo-2hit",
+        "boss-lunge",
+        "boss-curse-ring"
+      ],
+      "canGuard": true,
+      "canPatrol": false,
+      "canFlank": false,
+      "bossPhases": [
+        {
+          "phase": 1,
+          "label": "Warden of the Sealed Gate",
+          "minHpRatioExclusive": 0.65,
+          "maxHpRatioInclusive": 1.0,
+          "transitionInvulnMs": 0,
+          "armorBroken": false,
+          "attackWeights": [
+            { "attackId": "boss-sweep", "weight": 40, "cooldownMs": 1800 },
+            { "attackId": "boss-shield-bash", "weight": 30, "cooldownMs": 2400 },
+            { "attackId": "boss-overhead", "weight": 30, "cooldownMs": 3200 }
+          ]
+        },
+        {
+          "phase": 2,
+          "label": "Shattered Plate",
+          "minHpRatioExclusive": 0.3,
+          "maxHpRatioInclusive": 0.65,
+          "transitionInvulnMs": 1000,
+          "armorBroken": true,
+          "attackWeights": [
+            { "attackId": "boss-combo-2hit", "weight": 35, "cooldownMs": 2600 },
+            { "attackId": "boss-lunge", "weight": 30, "cooldownMs": 2800 },
+            { "attackId": "boss-sweep", "weight": 20, "cooldownMs": 1800 },
+            { "attackId": "boss-overhead", "weight": 15, "cooldownMs": 3200 }
+          ]
+        },
+        {
+          "phase": 3,
+          "label": "Crowned Cinder",
+          "minHpRatioExclusive": 0.0,
+          "maxHpRatioInclusive": 0.3,
+          "transitionInvulnMs": 1000,
+          "armorBroken": true,
+          "attackWeights": [
+            { "attackId": "boss-curse-ring", "weight": 30, "cooldownMs": 5000 },
+            { "attackId": "boss-combo-2hit", "weight": 30, "cooldownMs": 2400 },
+            { "attackId": "boss-overhead", "weight": 25, "cooldownMs": 2800 },
+            { "attackId": "boss-lunge", "weight": 15, "cooldownMs": 2600 }
+          ]
+        }
+      ]
+    }
+  ]
+}
